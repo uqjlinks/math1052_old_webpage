@@ -1,0 +1,233 @@
+This is TeX, Version 3.14159 (Web2C 7.3.1) (format=latex 1999.10.30)  7 MAR 2001 16:26
+**tutes
+(tutes.tex
+LaTeX2e <1998/12/01> patch level 1
+Babel <v3.6x> and hyphenation patterns for american, french, german, ngerman, n
+ohyphenation, loaded.
+(/opt/local/teTeX/share/texmf/tex/latex/base/article.cls
+Document Class: article 1999/01/07 v1.4a Standard LaTeX document class
+(/opt/local/teTeX/share/texmf/tex/latex/base/size12.clo
+File: size12.clo 1999/01/07 v1.4a Standard LaTeX file (size option)
+)
+\c@part=\count79
+\c@section=\count80
+\c@subsection=\count81
+\c@subsubsection=\count82
+\c@paragraph=\count83
+\c@subparagraph=\count84
+\c@figure=\count85
+\c@table=\count86
+\abovecaptionskip=\skip41
+\belowcaptionskip=\skip42
+\bibindent=\dimen102
+)
+(/opt/local/teTeX/share/texmf/tex/latex/amsfonts/amsfonts.sty
+Package: amsfonts 1997/09/17 v2.2e
+\@emptytoks=\toks14
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 133.
+)
+(/opt/local/teTeX/share/texmf/tex/latex/base/latexsym.sty
+Package: latexsym 1998/08/17 v2.2e Standard LaTeX package (lasy symbols)
+\symlasy=\mathgroup6
+LaTeX Font Info:    Overwriting symbol font `lasy' in version `bold'
+(Font)                  U/lasy/m/n --> U/lasy/b/n on input line 29.
+)
+No file tutes.aux.
+\openout1 = `tutes.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 17.
+LaTeX Font Info:    ... okay on input line 17.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 17.
+LaTeX Font Info:    ... okay on input line 17.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 17.
+LaTeX Font Info:    ... okay on input line 17.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 17.
+LaTeX Font Info:    ... okay on input line 17.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 17.
+LaTeX Font Info:    ... okay on input line 17.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 17.
+LaTeX Font Info:    ... okay on input line 17.
+LaTeX Font Info:    Try loading font information for U+msa on input line 68.
+(/opt/local/teTeX/share/texmf/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 1995/01/05 v2.2e AMS font definitions
+)
+LaTeX Font Info:    Try loading font information for U+msb on input line 68.
+
+(/opt/local/teTeX/share/texmf/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 1995/01/05 v2.2e AMS font definitions
+)
+LaTeX Font Info:    Try loading font information for U+lasy on input line 68.
+
+(/opt/local/teTeX/share/texmf/tex/latex/base/ulasy.fd
+File: ulasy.fd 1998/08/17 v2.2eLaTeX symbol font definitions
+)
+Underfull \hbox (badness 10000) in paragraph at lines 64--72
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 64--72
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 72--77
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 80--88
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 80--88
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 88--93
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 99--103
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 106--119
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 106--119
+
+ []
+
+[1
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 119--124
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 127--133
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 127--133
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 133--137
+
+ []
+
+[2]
+Underfull \hbox (badness 10000) in paragraph at lines 147--151
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 160--165
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 165--181
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 165--181
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 165--181
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 165--181
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 165--181
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 165--181
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 189--193
+
+ []
+
+[3]
+Underfull \hbox (badness 10000) in paragraph at lines 196--202
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 202--208
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 208--214
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 216--227
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 216--227
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 216--227
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 230--245
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 230--245
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 230--245
+
+ []
+
+[4] [5] (tutes.aux) ) 
+Here is how much of TeX's memory you used:
+ 347 strings out of 10901
+ 3746 string characters out of 72184
+ 48928 words of memory out of 263001
+ 3317 multiletter control sequences out of 10000+0
+ 9540 words of font info for 38 fonts, out of 400000 for 1000
+ 14 hyphenation exceptions out of 1000
+ 22i,5n,22p,205b,169s stack positions out of 300i,100n,500p,50000b,4000s
+
+Output written on tutes.dvi (5 pages, 10756 bytes).

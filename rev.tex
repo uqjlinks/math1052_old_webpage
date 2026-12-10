@@ -1,0 +1,413 @@
+
+
+
+
+
+%\documentstyle[12pt]{article}
+\documentclass[12pt]{article}
+\setlength{\textwidth}{183.4truemm}
+\setlength{\textheight}{259.5truemm}
+\setlength{\oddsidemargin}{-12.35mm}
+\setlength{\evensidemargin}{7.05mm}
+\setlength{\topmargin}{-20.3truemm}
+%\topmargin-1cm
+%\textwidth18cm
+%\textheight23cm
+%\oddsidemargin0cm
+\usepackage{amsfonts,latexsym}
+\begin{document}
+\newcommand{\de}{\delta}\newcommand{\ga}{\gamma}
+\newcommand{\e}{\epsilon} \newcommand{\ot}{\otimes}
+\newcommand{\be}{\begin{equation}} \newcommand{\ee}{\end{equation}}
+\newcommand{\ba}{\begin{eqnarray}} \newcommand{\ea}{\end{eqnarray}}
+\newcommand{\tmod}{{\cal T}}\newcommand{\amod}{{\cal A}}
+\newcommand{\bemod}{{\cal B}}\newcommand{\cmod}{{\cal C}}
+\newcommand{\dmod}{{\cal D}}\newcommand{\hmod}{{\cal H}}
+\newcommand{\s}{\scriptstyle}\newcommand{\tr}{{\rm tr}}
+\newcommand{\einsop}{{\bf 1}}
+\def\oR{R^*} \def\upa{\uparrow}
+\def\R{\overline{R}} \def\doa{\downarrow}
+\def\oL{\overline{\Lambda}}
+\def\nn{\nonumber} \def\dag{\dagger}
+\def\be{\begin{equation}}
+\def\ee{\end{equation}}
+\def\bea{\begin{eqnarray}}
+\def\eea{\end{eqnarray}}
+\def\ve{\epsilon}
+\def\si{\sigma}
+\def\th{\theta} \def\ga{\gamma}
+\def\l{\left}
+\def\r{\right}
+%\def\a{\alpha}
+\def\b{\beta}
+\def\d{\delta}
+\def\g{\gamma}
+\def\La{\Lambda}
+\def\w{\overline{w}}
+\def\u{\overline{u}}
+\def\o{\overline}
+\def\rr{\mathcal{R}}
+\def\T{\mathcal{T}}
+\def\N{\overline{N}}
+\def\Q{\overline{Q}}
+\def\L{\mathcal{L}}
+\def\i{\mathbf{i}} 
+\def\j{\mathbf{j}}
+\def\k{\mathbf{k}}
+\def\r{\mathbf{r}} 
+\def\a{\mathbf{a}}
+\def\v{\mathbf{v}}
+\def\F{\mathbf{F}} 
+\def\p{\partial} 
+\newcommand{\reff}[1]{eq.~(\ref{#1})}
+%\draft
+
+\centerline{ MATH1052 - MIDSEMESTER EXAM REVIEW} 
+
+~~\\
+\begin{flushleft}
+\underline{Motion in 3-dimensional space}
+\end{flushleft}
+~~\\
+- Show that if a particle moves with constant speed, then the velocity
+and
+acceleration vectors are orthogonal. \\
+~~\\
+- Find the velocity, acceleration and speed of the particle whose
+position
+vector is
+$${\mathbf r}(t)=e^t(\cos t {\mathbf i}+\sin t{\mathbf j})+t{\mathbf
+k}.$$
+~~\\
+\begin{flushleft}
+\underline{Equation of a plane}
+\end{flushleft}
+~~\\
+- Find the equation of the plane that passes through the origin and the
+points (2,-4,6) and (5,1,3). \\
+~~\\
+- Find the equation of the plane through the point (1,-1,1) and with
+normal vector ${\mathbf i}+{\mathbf j}-{\mathbf k}$.
+~~\\
+\begin{flushleft}
+\underline{Parameterization of curves and surfaces}
+\end{flushleft}
+- Show that if the point $(a,b,c)$ lies on the hyperbolic paraboloid
+$z=y^2-x^2$ then the lines with parametric equations
+$$x=a+t,~~~y=b+t,~~~z=c+2(b-a)t$$
+and
+$$x=a+t,~~~y=b-t,~~~z=c-2(b+a)t$$
+both lie entirely on this paraboloid.
+\\~~\\
+- Give a parametrized expression for the curve of intersection for the
+surfaces
+$$z=x^2+5,$$
+and
+$$z=6x+y-4.$$
+~~\\
+\begin{flushleft}
+\underline{Line integrals}
+\end{flushleft}
+~~\\
+- Find the length of the curve traced out  by the position vector
+$${\mathbf r}(t)=\sqrt 2\,t{\mathbf i}+e^t{\mathbf j}+e^{-t}{\mathbf 
+k}$$
+for $0\leq t\leq 1$.
+\\~~\\
+- Calculate the work done in moving a particle in a straight line
+from (1,1) to (4,-2) where the force is given by
+$$\F (x,y) = \left(
+\frac{y^2}{x^2}\right)\i-\left(\frac{2y}{x}\right)\j.$$
+~~\\
+\begin{flushleft}
+\underline{Contour diagrams}
+\end{flushleft}
+~~\\
+- Draw contour diagrams for the values $f=1,0,-1$ for
+$$f(x,y)= 2x-y+1$$
+and
+$$f(x,y)=x^2-4x+y^2+2y . $$
+~~\\
+\begin{flushleft}
+\underline{Identify quadric surfaces}
+\end{flushleft}
+~~\\
+- Find an equation for the surface of all points that are equidistant
+from
+the point (-1,0,0) and the plane $x=1$. Identify the surface.\\
+~~\\
+- Reduce the following equation to standard form and identify the
+surface
+$$x^2+y^2-4z^2+4x-6y-8z=13.$$
+~~\\
+\begin{flushleft}
+\underline{Limits}
+\end{flushleft}
+~~\\
+- Evaluate the following limits, if they exist, or show they do not
+exist.
+$$\lim_{(x,y)\rightarrow(0,0)} \frac{x^2+y^2}{\sqrt{x^2+y^2+1}-1},$$
+$$\lim_{(x,y)\rightarrow(0,0)} x^2 \sin (x/y), $$
+$$\lim_{(x,y)\rightarrow(0,0)} \frac{xy+y^3}{x^2+y^4}. $$
+~~\\
+\begin{flushleft}
+\underline{Partial derivatives}
+\end{flushleft}
+~~\\
+- For an ideal gas the pressure, volume and temperature are related
+through
+$$PV=kT$$
+where $k$ is a constant. Show that
+$$\frac{\p P}{\p V}\frac{\p V}{\p T}\frac{\p T}{\p P}=-1.$$
+\\ ~~ \\
+- For
+$$u=x^5y^4-3x^2y^3+2x^2$$
+show that
+$$\frac{\p^2 u}{\p x\p y}=\frac{\p^2 u}{\p y\p x}. $$
+~~\\
+\begin{flushleft}
+\underline{Gradient}
+\end{flushleft}
+~~\\
+- For $f(x,y,z)=xy+yz^2+xz^3$ find the gradient and evaluate it at the
+point (2,0,3). \\
+~~\\
+- The temperature $T$ in a metal ball is inversely proportional to the
+distance from the centre of the ball, which we take to be the origin.
+Show that at any point in the ball the direction of greatest increase in
+temperature is given by a vector that points towards the origin.
+\\
+~~\\
+\begin{flushleft}
+\underline{Conservative fields}
+\end{flushleft}
+~~\\
+- Find a function $\phi(x,y,z)$ such that $\F=\nabla\phi$ where
+$$\F=(2xz+\sin y)\i+x\cos y \j+x^2\k . $$
+~~\\
+- Show that
+$$\F(x,y)=x\exp y \i+y\exp x \j $$
+is not conservative.
+~~\\
+\begin{flushleft}
+\underline{Directional derivative}
+\end{flushleft}
+~~\\
+- Find the directional derivative of
+$$f(x,y,z)=\frac{x}{y+z}$$
+at the point (4,1,1) in the direction of the vector
+$$\v=\i+2\j+3\k. $$
+~~\\
+- Find the directional derivative of
+$$f(x,y)=x^2y^3+2x^4y$$
+at the point (1,-2) in the direction with angle $\pi/3$ above the
+positive $x$-axis.
+~~\\
+\begin{flushleft}
+\underline{Differentials}
+\end{flushleft}
+~~\\
+- Find the differential of the function
+$$ w=x\sin yz. $$
+~~\\
+- Use differentials to estimate the volume of tin in a closed tin can
+with
+diameter
+8 cm and height 12 cm if the tin is 0.04 cm thick.
+\vfil\eject
+~~\\
+\begin{flushleft}
+\underline{Approximations to surfaces}
+\end{flushleft}
+~~\\
+- Find the equation of the tangent plane to the surface
+$$f(x,y)= \ln ( x^2-y^3 )$$
+at the point $x=1, \, y=-1$. \\
+~~\\
+- Find the second order Taylor's series approximation for the function
+$$f(x,y)= x^2- xy +y^2$$
+at the point $x=y=0$.
+~~\\
+\begin{flushleft}
+\underline{Find and classify critical points}
+\end{flushleft}
+~~\\
+- Find and classify the critical points for the function
+$$f(x,y)=2x^3+xy^2+5x^2+y^2. $$
+~~\\
+- Find the dimensions of the rectangular box with largest volume if the
+total surface area is given as 64 cm$^2$.
+
+
+
+\end{document}
+
+
+~~\\
+\begin{flushleft} 
+\underline{Identify quadric surfaces}  
+\end{flushleft}
+~~\\
+- Find an equation for the surface of all points that are equidistant from
+the point (-1,0,0) and the plane $x=1$. Identify the surface.\\
+~~\\
+- Reduce the following equation to standard form and identify the surface
+$$x^2+y^2-4z^2+4x-6y-8z=13.$$ 
+~~\\
+\begin{flushleft} 
+\underline{Motion in 3-dimensional space} 
+\end{flushleft}
+~~\\
+- Show that if a particle moves with constant speed, then the velocity and
+acceleration vectors are orthogonal. \\
+~~\\
+- Find the velocity, acceleration and speed of the particle whose position
+vector is 
+$${\mathbf r}(t)=e^t(\cos t {\mathbf i}+\sin t{\mathbf j}+t{\mathbf
+k}.$$ 
+~~\\
+\begin{flushleft} 
+\underline{Partial derivatives} 
+\end{flushleft}
+~~\\ 
+- For an ideal gas the pressure, volume and temperature are related
+through
+$$PV=kT$$ 
+where $k$ is a constant. Show that 
+$$\frac{\p P}{\p V}\frac{\p V}{\p T}\frac{\p T}{\p P}=-1.$$ 
+\\ ~~ \\
+- For 
+$$u=x^5y^4-3x^2y^3+2x^2$$ 
+show that 
+$$\frac{\p^2 u}{\p x\p y}=\frac{\p^2 u}{\p y\p x}. $$ 
+~~\\
+\begin{flushleft} 
+\underline{Equation of a plane} 
+\end{flushleft}
+~~\\
+- Find the equation of the plane that passes through the origin and the
+points (2,-4,6) and (5,1,3). \\
+~~\\
+- Find the equation of the plane through the point (1,-1,1) and with
+normal vector ${\mathrm i}+{\mathrm j}-{\mathrm k}$. 
+~~\\
+\begin{flushleft}
+\underline{Line integrals}  
+\end{flushleft}
+~~\\
+- Find the length of the curve traced out  by the position vector 
+$${\mathrm r}(t)=\sqrt 2\,t{\mathrm i}+e^t{\mathrm j}+e^{-t}{\mathrm k}$$
+for $0\leq t\leq 1$. 
+\\~~\\
+- Calculate the work done in moving a particle in a straight line 
+from (1,1) to (4,-2) where the force is given by 
+$$\F (x,y) = \left( \frac{y^2}{x^2}\right)\i-\left(\frac{2y}{x}\right)\j.$$
+~~\\
+\begin{flushleft}
+\underline{Conservative fields}
+\end{flushleft}
+~~\\
+- Find a function $\phi(x,y,z)$ such that $\F=\nabla\phi$ where 
+$$\F=(2xz+\sin y)\i+x\cos y \j+x^2\k . $$ 
+~~\\
+- Show that 
+$$\F(x,y)=x\exp y \i+y\exp x \j $$ 
+is not conservative. 
+~~\\
+\begin{flushleft}
+\underline{Differentials}
+\end{flushleft}
+~~\\
+- Find the differential of the function 
+$$ w=x\sin yz. $$ 
+~~\\
+- Use differentials to estimate the volume of tin in a closed tin can with
+diameter
+8 cm and height 12 cm if the tin is 0.04 cm thick. 
+~~\\
+\begin{flushleft}
+\underline{Directional derivative}  
+\end{flushleft}
+~~\\
+- Find the directional derivative of 
+$$f(x,y,z)=\frac{x}{y+z}$$ 
+at the point (4,1,1) in the direction of the vector 
+$$\v=\i+2\j+3\k. $$ 
+~~\\
+- Find the directional derivative of 
+$$f(x,y)=x^2y^3+2x^4y$$ 
+at the point (1,-2) in the direction with angle $\pi/3$ above the
+positive $x$-axis. 
+~~\\
+\begin{flushleft}
+\underline{Approximations to surfaces}
+\end{flushleft}
+~~\\
+- Find the equation of the tangent plane to the surface 
+$$f(x,y)= \ln ( x^2-y^3 )$$ 
+at the point $x=1, \, y=-1$. \\
+~~\\
+- Find the second order Taylor's series approximation for the function 
+$$f(x,y)= x^2- xy +y^2$$ 
+at the point $x=y=0$. 
+~~\\
+\begin{flushleft}
+\underline{Limits}
+\end{flushleft}
+~~\\
+- Evaluate the following limits, if they exist, or show they do not
+exist.
+$$\lim_{(x,y)\rightarrow(0,0)} \frac{x^2+y^2}{\sqrt{x^2+y^2+1}-1},$$
+$$\lim_{(x,y)\rightarrow(0,0)} x^2 \sin (x/y), $$ 
+$$\lim_{(x,y)\rightarrow(0,0)} \frac{xy+y^3}{x^2+y^4}. $$
+~~\\
+\begin{flushleft}
+\underline{Contour diagrams}
+\end{flushleft}
+~~\\
+- Draw contour diagrams for the values $f=1,0,-1$ for 
+$$f(x,y)= 2x-y+1$$ 
+and 
+$$f(x,y)=x^2-4x+y^2+2y . $$
+~~\\
+\begin{flushleft}
+\underline{Parameterization of curves and surfaces}
+\end{flushleft}
+- Show that if the point $(a,b,c)$ lies on the hperbolic paraboloid 
+$z=x^2-y^2$ then the lines with parametric equations 
+$$x=a+t,~~~y=b+t,~~~z=c+2(b-a)t$$ 
+and 
+$$x=a+t,~~~y=b-t,~~~z=c-2(b+a)t$$ 
+both lie entirely on this paraboloid. 
+\\~~\\
+- Give a parametrized expression for the curve of intersection for the
+surfaces
+$$z=x^2+5,$$\
+
+$$z=6x+y-4.$$
+~~\\
+\begin{flushleft}
+\underline{Gradient}
+\end{flushleft}
+~~\\
+- For $f(x,y,z)=xy+yz^2+xz^3$ find the gradient and evaluate it at the
+point (2,0,3). \\
+~~\\
+- The temperature $T$ in a metal ball is inversely proportional to the 
+distance from the centre of the ball, which we take to be the origin.
+Show that at any point in the ball the direction of greatest increase in
+temperature is given by a vector that points towards the origin.
+\\~~\\
+\begin{flushleft}
+\underline{Find and classify critical points}
+\end{flushleft}
+~~\\
+- Find and classify the critical points for the function
+$$f(x,y)= 2x^3+xy^2+5x^2+y^2. $$
+~~\\
+- Find the dimensions of the rectangular box with largest volume if the
+total surface area is given as 64 cm$^2$. 
+
+\end{document} 
+
+

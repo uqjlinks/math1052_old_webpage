@@ -1,0 +1,83 @@
+= CLASS LIST of ALL enrolled students at ALL campus locations =
+ 
+MT152,2000,1,25/2/2000,MULTIVAR CALC&ORD DIFF EQ     
+StudentID,Grade,Mark,FamilyName,GivenNames,Mode,CourseCode,CourseTitle
+'344271991',  ,   ,ANGEL,TERRANCE DEAN,I,000 ,BA                            
+'353989999',  ,   ,BAPTIE,GLENN ALAN CHARLES,I,200 ,BE YR 1                       
+'358810999',  ,   ,BARKER,EDWARD WATSON,I,50GB,BSC/LLB PARALLEL              
+'804837008',  ,   ,BOSTROM,SANDRA MARIE,I,04AB,INCOMING STUDY ABROAD         
+'341235965',  ,   ,BROADFOOT,LACHLAN ROSS,I,20P ,BE MINPROC                    
+'355739992',  ,   ,BROWN,KATIE LEE,I,10T1,B INF TECH                    
+'354010995',  ,   ,BURCHARDT,TRENT DERRYN,I,200 ,BE YR 1                       
+'354012991',  ,   ,BURNS,OWEN ROBERT,I,200 ,BE YR 1                       
+'334326955',  ,   ,CANNAVAN,DAMIEN MICHAEL,I,500 ,LLB                           
+'362821004',  ,   ,CHAN,WING SHAN SHAN,I,200Q,BE/BBUS(MAN)                  
+'349442972',  ,   ,CHANDRA,AMAN PRAKASH,I,231 ,BE CHEMCONVER                 
+'362826009',  ,   ,CHEN,MICHAEL C,I,200 ,BE YR 1                       
+'802480994',  ,   ,CHENG,CHONG YUEN STANLEY,I,202 ,BE CIVIL                      
+'335858950',  ,   ,CLARK,DAVID ALEXANDER,I,100B,BSC                           
+'358481995',  ,   ,CONTARINO,DANIEL ROSS,I,201 ,BE CHEM                       
+'354961994',  ,   ,CRUMP,DAVID ,I,200 ,BE YR 1                       
+'354962997',  ,   ,CUMMING,DUNCAN GERRAINC,I,104 ,BSCAPP(GEOPH)                 
+'348335972',  ,   ,DAVIDSON,JONATHAN CHARLES,I,2030,BE ELEC                       
+'366679984',  ,   ,DE VRIES,MICHAEL JOHN,I,100P,BSC                           
+'354058997',  ,   ,DEAN,ADAM JOHN,I,200 ,BE YR 1                       
+'358494991',  ,   ,DEARNLEY,CARRIE ,I,100P,BSC                           
+'354067991',  ,   ,DONKIN,CLINTON ALEC,I,206 ,BE MINING                     
+'363936008',  ,   ,DOWLING,MARK RAYMOND,I,100P,BSC                           
+'306112939',  ,   ,DRACA,MIRKO ,I,000 ,BA                            
+'805106004',  ,   ,DRUMMEY,JAYNE CHRISTINE,I,04AB,INCOMING STUDY ABROAD         
+'352509994',  ,   ,EASTON,SARAH MARGRET,I,304P,BBUS (MAN)/BSC PARALLEL       
+'358192998',  ,   ,FU,DAVID HAN-SHENG,I,200 ,BE YR 1                       
+'355062999',  ,   ,GRAHAM,DANIEL ,I,100P,BSC                           
+'358540993',  ,   ,GRAHAM,SHARNA KAYE,I,10DP,BSC/BED (PARALLEL)            
+'358199999',  ,   ,GRIGG,DANIEL ,I,200 ,BE YR 1                       
+'355099991',  ,   ,HATHERLEY,KRISTIN MICHELLE,I,10YP,BSC/BA (PARALLEL)             
+'359590991',  ,   ,HAWKINS,RACHEL ,I,204 ,BE MECH                       
+'350783970',  ,   ,HOICH,TANIA SUSAN,I,100P,BSC                           
+'354150992',  ,   ,JONES,ANTHONY GEORGE,I,202 ,BE CIVIL                      
+'355193992',  ,   ,KHAN,ADAM ,I,200 ,BE YR 1                       
+'347822978',  ,   ,KIM,WILLIAM ,I,000D,BA/BED(PARALLEL)              
+'354168993',  ,   ,KUCZMENDA,MICHAEL JOHN,I,200Q,BE/BBUS(MAN)                  
+'367266985',  ,   ,LI,RAY ,I,10T1,B INF TECH                    
+'370804987',  ,   ,LICHTWARK,GLEN ANTHONY,I,100P,BSC                           
+'358107990',  ,   ,LORD,MATTHEW BRYCE,I,50GP,BSC/LLB PARALLEL              
+'804756000',  ,   ,MAHMOODIAN,AZADEH S,I,000 ,BA                            
+'804756000',  ,   ,MAHMOODIAN,AZADEH S,I,000 ,BA                            
+'354202992',  ,   ,MAHONY,BENJAMIN FRANCIS,I,202 ,BE CIVIL                      
+'370862983',  ,   ,MARTIN,GAVIN JAMES,I,100P,BSC                           
+'364254006',  ,   ,MATHESON,SIMON CHRISTOPHER,I,10DP,BSC/BED (PARALLEL)            
+'358240996',  ,   ,MAYNE,DAVID ANDREW,I,202 ,BE CIVIL                      
+'355303997',  ,   ,MCNALLY,TIMOTHY JOHN,I,100P,BSC                           
+'802547996',  ,   ,MELBYE,HELGE WERNER ,I,204A,BE (MECH & SPACE)             
+'358655994',  ,   ,MODRA,COURTNEY JAYNE,I,100P,BSC                           
+'359941001',  ,   ,OLIVER LANGE,JANE ,I,A04A,BARCH                         
+'806110006',  ,   ,PARK,EUN NA PATRICIA,I,100B,BSC                           
+'358679990',  ,   ,PARMITER,SIMON JOHN,I,100P,BSC                           
+'355407998',  ,   ,PICKERING,LUKE EDWARD,I,100B,BSC                           
+'351108992',  ,   ,PICKETT,TREVOR WILLIAM,I,10T0,BINFTECH/BA                   
+'341629966',  ,   ,PICKFORD,CHRISTOPHER JAMES,I,206 ,BE MINING                     
+'345289971',  ,   ,PITT,MELANIE JANE,I,100P,BSC                           
+'373665983',  ,   ,RAZA,SHERAZ MOHAMMED,I,200 ,BE YR 1                       
+'354291992',  ,   ,RODWELL,LEE-RAE ANN,I,200 ,BE YR 1                       
+'359954007',  ,   ,RYAN,THOMAS SAMUEL,I,A04A,BARCH                         
+'373914982',  ,   ,SIMA,YITKA MARIE,I,20W ,BE ENVIRON                    
+'353433991',  ,   ,SIRL,DAVID JOHN,I,300B,BCOM/BSC PARALLEL             
+'355509993',  ,   ,SISSON,OLIVIA MARGUERITE,I,10DB,BSC/BED (PARALLEL)            
+'371201987',  ,   ,SLYKERMAN,ADAM ,I,2030,BE ELEC                       
+'363232003',  ,   ,SMITH,CHRISTOPHER PAUL,I,200 ,BE YR 1                       
+'364524002',  ,   ,SOWTER,DANIEL VICTOR,I,100B,BSC                           
+'354340993',  ,   ,SPENCE,BRENDON ,I,200 ,BE YR 1                       
+'354349990',  ,   ,STROBEL,DAVID ANDREW,I,200 ,BE YR 1                       
+'355584994',  ,   ,THORLEY,TROY DANIEL,I,100P,BSC                           
+'364584004',  ,   ,THORNE,STEPHEN JAMES,I,100P,BSC                           
+'802904995',  ,   ,TIDWELL,KEVIN MARTIN,I,04AB,INCOMING STUDY ABROAD         
+'363278009',  ,   ,TURK,DOUGLAS JAMES,I,200 ,BE YR 1                       
+'320184923',  ,   ,TWIGG,SONIA ,I,100B,BSC                           
+'333109959',  ,   ,VEALL,MARK ADRIAN JOHN,I,000 ,BA                            
+'355622995',  ,   ,VULIC,BOJAN ,I,10DP,BSC/BED (PARALLEL)            
+'801036981',  ,   ,WEN,SHIH-YI SONNY,I,200 ,BE YR 1                       
+'126139800',  ,   ,WINNER,JOHN CRAIG,I,000D,BA/BED(PARALLEL)              
+'369750981',  ,   ,WOOD,MATTHEW JAMES,I,204A,BE (MECH & SPACE)             
+'355695993',  ,   ,YOUNGER,MAUREEN ,I,100B,BSC                           
+End of FULL Class List - 78 - records

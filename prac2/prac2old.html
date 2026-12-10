@@ -1,0 +1,52 @@
+<!doctype html public "-//w3c//dtd html 4.0 transitional//en">
+<html>
+<head>
+   <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+   <meta name="Generator" content="Microsoft Word 97">
+   <meta name="GENERATOR" content="Mozilla/4.7 [en] (X11; I; SunOS 5.7 sun4u) [Netscape]">
+   <title>MT152</title>
+</head>
+<body>
+
+<center><b><font size=+2>MT152 Semester 1 2000</font></b>
+<p><b><font size=+2>Practical Exercise 2</font></b></center>
+
+<p><br>
+<br>
+<p>This weeks assignment continues the basic introduction to MATLAB. Today
+we will plot some simple functions and some parameterised curves. Begin
+by reading section 4 of the MATLAB introduction notes. We will also introduce
+the concepts of arrays.
+<p><b>Assignment</b>: There are many ways to plot functions in MATLAB.
+<ol>
+<li>
+Set up an array of x values between 0 and <font face="Symbol">2p&nbsp;</font>
+spaced 0.01 apart by executing</li>
+</ol>
+>>x = 0:0.01:2*pi
+<p>You should several screens of numbers scroll by; these are the array
+elements. To empty the x variable, execute <b>clear x</b>. Now repeat the
+command with a ; at the end, that is execute:
+<p>>>x = 0:0.01:2*pi;
+<p>This suppresses the screen output.
+<p>2. Create the y and t arrays with y = cos(3*x) and t = sin(x). Use <b>plot(x,y)
+</b>and <b>plot(x,t)</b> to show the functions y(x) and t(x). Try using
+different symbols, such as *'s with<b> plot(x,t,*)</b>. (See help plot
+for more details on plot). Then plot y versus t. Where have you seen this
+figure before? Try several other parameterisations of the form y = cos(nx)
+and t = sin(mx), where m and n are integers. (These curves are known as
+Lissajus figures.)
+<p>3. A moon has a circular orbit around a planet at a radius of 1 and
+makes 12 revolutions in a year. The planet itself revolves in a circular
+orbit around a sun at a distance of 5 and makes one revolution per year.
+It time t is measured in years, explain why the x and y coordinates for
+the moon are given by
+<p>x(t) = 5cos(2<font face="Symbol">p</font>t) + cos(24<font face="Symbol">p</font>t)
+and y(t) = 5sin(2<font face="Symbol">p</font>t) + sin(24<font face="Symbol">p</font>t)
+<p>Plot x and y individually versus 0 &lt; t &lt; 1, then plot the motion
+in the xy-plane. Differentiate these expressions and find the velocity
+vector.
+<br>&nbsp;
+<br>&nbsp;
+</body>
+</html>

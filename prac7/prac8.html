@@ -1,0 +1,63 @@
+<!doctype html public "-//w3c//dtd html 4.0 transitional//en">
+<html>
+<head>
+   <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+   <meta name="Generator" content="Microsoft Word 97">
+   <meta name="GENERATOR" content="Mozilla/4.7 [en] (X11; I; SunOS 5.7 sun4u) [Netscape]">
+   <title>MT152</title>
+</head>
+<body>
+
+<center><b><font size=+2>MT152 Semester 1 2000</font></b>
+<p><b><font size=+2>Practical Exercise 8</font></b></center>
+
+<p><br>
+<br>
+<p>Euler?s method can be coded in MATLAB using <b>for</b> loops. While
+Euler?s method often looks good, it tends to become inaccurate after several
+thousand steps (depending upon the specific differential equation.) In
+this and subsequent weeks, we will use MATLAB to numerically integrate
+ordinary differential equations.
+<p><b>Assignment</b>
+<ol>
+<li>
+The solution to the differential equation</li>
+
+<p><br><img SRC="Image5.gif" height=41 width=86>
+<p>over the interval 0 &lt; x &lt; 7.5 subject to the initial condition
+f(0) = 2 can be evaluated with MATLAB using <b>for</b> loops. We are interested
+in using Euler?s method for various intervals <font face="Symbol">D</font>x.
+If we number our set of x and f values with a subscript n, then Euler?s
+formula for this differential equation becomes
+<p><img SRC="Image6.gif" height=42 width=285>
+<p>We now wish to divide our x interval into N steps and to run this formula
+forward while saving all the information along the way into arrays. To
+drive this formula forward in <font face="Symbol">D</font>x = 0.25 increments,
+we first calculate the number of increments N = 7.5/<font face="Symbol">D</font>x
+and then enter the following code which calculates the x and f values and
+stores them in two arrays of size N+1 (31 for the increment size <font face="Symbol">D</font>x
+= 0.25):
+<p>>> x(1) = 0;
+<p>>> f(1) = 2;
+<p>>> N = 30;
+<p>>> for n = 2:N+1, x(n) = x(n-1) + 7.5/N; end
+<p>>> for m=2:N+1, f(m) = f(m-1) + (7.5/N)*(x(m-1)^3-f(m-1)^2); end
+<p>>> plot(x,f)
+<p>The first two lines enter the initial value of x and f into the first
+elements of the arrays, while the for loop then increments m and stores
+the latest value of f into the array as element number m. The final command
+draws a graph of the f versus x. Repeat this summation for <font face="Symbol">D</font>x
+= 0.1 and 0.05. Change the names of your horizontal and vertical variables
+to x2, f2 and x3, f3 when you run the summations for the second and third
+times, then plot&nbsp; these approximations on one graph with
+<p>>> plot(x2,f2,x3,f3)
+<li>
+Use Euler?s method to solve the differential equation</li>
+</ol>
+
+<dir><img SRC="Image7.gif" height=41 width=86>
+<p>with f(0) = 1 over the interval 0 &lt; x &lt; 10 for <font face="Symbol">D</font>x
+= 0.2, 0.04, and 0.01 and plot these approximations on a single graph.</dir>
+
+</body>
+</html>

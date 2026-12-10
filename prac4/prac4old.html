@@ -1,0 +1,37 @@
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=windows-1252">
+<META NAME="Generator" CONTENT="Microsoft Word 97">
+<TITLE>MT152</TITLE>
+</HEAD>
+<BODY>
+
+<B><FONT SIZE=5><P ALIGN="CENTER">MT152&#9;Semester 1&#9;1999</P>
+<P ALIGN="CENTER"></P>
+<P ALIGN="CENTER">Practical Exercise 4</P>
+</B></FONT><FONT SIZE=4><P ALIGN="JUSTIFY"></P>
+</FONT><P ALIGN="JUSTIFY">&nbsp;</P>
+<P ALIGN="JUSTIFY">Today we will examine the concepts of continuity of surfaces.  </P>
+<P ALIGN="JUSTIFY"></P>
+<B><P ALIGN="JUSTIFY">Assignment</P>
+</B><P ALIGN="JUSTIFY"></P>
+<OL>
+
+<P ALIGN="JUSTIFY"><LI>Let’s begin with some background.  A function f(x,y) has a <B>limit</B> L at the point (a,b) if the absolute value of the difference between | f(x,y) – L| is less than some small constant, called <FONT FACE="Symbol">e</FONT>, over a rectangular region   (a - <FONT FACE="Symbol">d</FONT> &lt; x &lt; a + <FONT FACE="Symbol">d</FONT>) and  (b - <FONT FACE="Symbol">d</FONT> &lt; y &lt; b + <FONT FACE="Symbol">d</FONT>) surrounding the point (a,b) where <FONT FACE="Symbol">d</FONT> is a number that you pick. Consider the function</LI></P>
+<P ALIGN="JUSTIFY"></P>
+<P ALIGN="JUSTIFY"><IMG SRC="Image7.gif" WIDTH=116 HEIGHT=48>,</P>
+<P ALIGN="JUSTIFY"></P>
+<P ALIGN="JUSTIFY">Evaluate the function at the point (2,3).  Now make a plot of the surface given by P(x,y) = |f(x,y)-f(2,3)| in the region surrounding (2,3).  Use <FONT FACE="Symbol">d</FONT> = 0.1 and from the figure pick the smallest <FONT FACE="Symbol">e</FONT> that you can.  Repeat the procedure for <FONT FACE="Symbol">d </FONT>= 0.01.  (You do not need a huge number of points in the x and y directions a 20-by-20 grid is probably good enough.)  Plot the contour diagrams with the contour command, which has the form <B>contour(X,Y,P,N)</B>, where X is the array of x-grid points, Y is the array of y-grid points, P is the array of function values and N is an integer telling MATLAB how many contours to generate.</P>
+<P ALIGN="JUSTIFY"></P>
+<P ALIGN="JUSTIFY"><LI>Now consider the function of question 1 around the point (0,0).  The function is not defined at this location so when plotting the surface, we must be sure to skip over this point.  We can do this by making sure that our x and y arrays do not include the value 0.  For example,</LI></P>
+<P ALIGN="JUSTIFY"></P>
+<P ALIGN="JUSTIFY">&gt;&gt;x = -.315: .02 : .315;</P>
+<P ALIGN="JUSTIFY"></P>
+<P ALIGN="JUSTIFY">will span create an x-array over the domain -.315 &lt; x &lt; .315 in intervals of 0.02.  This will skip over x = 0.  A similar command works for y.  Now use meshgrid, and then calculate and plot the surface as we have been doing.  You will see that the surface has a strange folded shape around (0,0).  Make a contour plot with 10 contours. </P>
+<P ALIGN="JUSTIFY"></P>
+<P ALIGN="JUSTIFY"><LI>You can understand what is happening as you approach the origin along a line y = kx, where k is a given slope, by substituting this into the equation above and then letting x go to 0.  Make a graph of the resulting values of f(0,0) versus the range of slope values –10 &lt; k &lt; 10.</LI></P></OL>
+
+<P ALIGN="JUSTIFY"> </P>
+<P ALIGN="JUSTIFY"></P>
+<P ALIGN="JUSTIFY">&nbsp;</P></BODY>
+</HTML>

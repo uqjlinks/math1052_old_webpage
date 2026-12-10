@@ -1,0 +1,35 @@
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=windows-1252">
+<META NAME="Generator" CONTENT="Microsoft Word 97">
+<TITLE>MT152</TITLE>
+</HEAD>
+<BODY>
+
+<B><FONT SIZE=5><P ALIGN="CENTER">MT152&#9;Semester 1&#9;1999</P>
+<P ALIGN="CENTER"></P>
+<P ALIGN="CENTER">Practical Exercise 9</P>
+</B></FONT><FONT SIZE=4><P ALIGN="JUSTIFY"></P>
+</FONT><P ALIGN="JUSTIFY">&nbsp;</P>
+<P ALIGN="JUSTIFY">&nbsp;</P>
+<P ALIGN="JUSTIFY">A more accurate method for numerically integrating differential equations is called the Runge-Kutta method (named after the two applied mathematicians at Cambridge University who devised it about 100 years ago).  The details are not important for this course, but we can use the built-in MATLAB implementation of this method.  First, however, you must read about writing functions as ‘m-files’.</P>
+<P ALIGN="JUSTIFY"></P>
+<B><P ALIGN="JUSTIFY">Assignment</P>
+</B><P ALIGN="JUSTIFY"></P>
+<OL>
+
+<P ALIGN="JUSTIFY"><LI>Read section 8 of the MATLAB introduction notes on how to create an m-file to represent a function. Do exercises (a) and (c) at the end of Section 8.  Before you start entering your m-file, you should tell MATLAB what directory that you want to be working in.  The following commands may be useful to help change the directory from which MATLAB is operating:</LI></P>
+<P ALIGN="JUSTIFY"></P>
+<P ALIGN="JUSTIFY">&gt;&gt; pwd  (prints the current directory)</P>
+<P ALIGN="JUSTIFY">&gt;&gt; dir (lists files in the current directory)</P>
+<P ALIGN="JUSTIFY">&gt;&gt; cd a:  (changes the operating directory to the floppy drive)</P>
+<P ALIGN="JUSTIFY"></P>
+<P ALIGN="JUSTIFY">I suggest that you change your operating directory to the a: drive before trying to save m-files.  You must save your function as an m-file before trying to evaluate it in the MATLAB command window.  Also, if you change your function in the editor after using it in the command window, then be sure to clear the name of the function in the command window.  For example, suppose I have a function f(x) saved in the m-file f.m, and I evaluate f(.2).  Then I decide to change the formula stored in f.m.  I should make the change in the editor, save the m-file, and then type</P>
+<P ALIGN="JUSTIFY"></P>
+<P ALIGN="JUSTIFY">&gt;&gt; clear f</P>
+<P ALIGN="JUSTIFY"></P>
+<P ALIGN="JUSTIFY">in the command window so that MATLAB will load in the revised m-file.</P>
+<P ALIGN="JUSTIFY"></P>
+<P ALIGN="JUSTIFY"><LI>Read section 10.1 of the MATLAB Introduction notes on writing scalar differential equations as m-files and then using the <B>ode45</B> command to integrate them.  Work through the example in the notes and answer the question in exercise (b) at the end of section 10.1.  As you work through section 10.1, don’t worry much about the discussion on the accuracy options or in plotting the analytical solution.</LI></P></OL>
+</BODY>
+</HTML>

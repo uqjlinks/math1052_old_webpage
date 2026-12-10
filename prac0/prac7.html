@@ -1,0 +1,95 @@
+<!doctype html public "-//w3c//dtd html 4.0 transitional//en">
+<html>
+<head>
+   <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+   <meta name="Generator" content="Microsoft Word 97">
+   <meta name="GENERATOR" content="Mozilla/4.7 [en] (X11; I; SunOS 5.7 sun4u) [Netscape]">
+   <title>MT152</title>
+</head>
+<body>
+
+<center><b><font size=+2>MT152 Semester 1 2000</font></b>
+<p><b><font size=+2>Practical Exercise 7</font></b></center>
+
+<p><br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<p>MATLAB has built-in command which can be used to evaluate series summations.
+This practical uses for-loops to evaluate series and to approximate integrals.
+<p><b>Assignment</b>
+<ol>
+<li>
+The series summation</li>
+
+<br>&nbsp;
+<p>&nbsp;
+<br>&nbsp;
+<br>&nbsp;
+<br>&nbsp;
+<br>&nbsp;
+<p><img SRC="Image36.gif" height=45 width=81>
+<p>can be evaluated with MATLAB using <b>for</b> loops. To code up a formula
+for S, we use the code segment
+<p>>>S = 0;
+<p>>> for n = 1: N, S=S + n;&nbsp; end
+<p>>>S
+<p>which causes the index n to loop over 1-N. Notice the comma at the end
+of the <b>for</b> command and the lack of any punctuation after the <b>end</b>
+command. Each time the loop is gone through, the value of the index n is
+added to the running total stored in the variable sum. Try typing in this
+code for a value of N = 150 and confirm that the answer does check with
+the formula S(N) = N(N+1)/2. Use this technique to verify that
+<p><img SRC="Image37.gif" height=45 width=232>
+<p>for various values of N.
+<br>&nbsp;
+<li>
+We can use summations to approximate integrals. Consider the integral</li>
+
+<br>&nbsp;
+<p>&nbsp;
+<br>&nbsp;
+<br>&nbsp;
+<br>&nbsp;
+<br>&nbsp;
+<p><img SRC="Image38.gif" height=34 width=56>
+<p>Divide the interval 0 &lt; x &lt; 4 into N equal size pieces, and number
+them by n = 1 to N. We write the integral as a summation of rectangular
+areas of width dx = 4/N and calculate the height based on the value x =
+(n - 1)*dx at the left boundary of each rectangle. Thus,
+<p><img SRC="Image39.gif" height=45 width=257>
+<p>Use a <b>for</b> loop to code this summation and compare your result
+with the actual value. If we use the right boundary of the rectangle for
+evaluating the exponential function, then we get the modified formula
+<p><img SRC="Image40.gif" height=45 width=226>
+<p>For any given N, these two estimates give limits that bound the actual
+answer from above and below. As N increases, then the bounds shrink closer
+towards the actual answer.
+<li>
+Multiple integrals can be evaluated by "nesting" for-loops. For example,
+to evaluate the double integral</li>
+</ol>
+
+<dir><img SRC="Image41.gif" height=34 width=94>
+<p>we first divide the x and y intervals of integration into 0 &lt; n &lt;
+N and 0 &lt; m &lt; M respectively. Then we divide up the region of integration
+into a series of rectangular patches, where for a given n and m: dx = 2/N,
+dy = 4/M, x = (n-1)2/N, and y = (m-1)4/M. This allows us to replace the
+double integral with the double summation
+<p><img SRC="Image42.gif" height=45 width=128>
+<p>where to save space I have written f(n,m) as an abbreviation for the
+integrand obtained by replacing x and y with their values in terms of n
+and m. To code a double sum in MATLAB, you use the commands
+<p>>> I = 0;
+<p>>> for m = 1:M, for n = 1:N,&nbsp; I = I + f(n,m)*(2/N)*(4/M); end,
+end
+<p>>>I
+<br>Try evaluating the double integral this way and compare the summation
+with the exact answer.</dir>
+
+</body>
+</html>

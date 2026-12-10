@@ -1,0 +1,47 @@
+Week,Lecture Topics,Reading,Tutorial Problems,Practical Exercise
+Week 1,Parameterisation of curves time as a variable,Ch. 16.1,No meeting,No meeting
+ ,2-d and 3-d curves and surface intersection,Ch. 16.1
+ ,curves as vectors: motion; velocity; acceleration,Ch. 16.2
+Week 2,motion in a circle- arc length line integrals,Ch. 18.1,Ch. 16.1 4; 17; 33,Basic matlab: plotting
+ ,rules for vector calculus: derivatives; integrals, Ch. 18.2,Ch. 16.2 14; 24,a funtion
+ ,line integrals and applications: magnetic fields
+Week 3,Functions of several variables: examples,Ch. 11.1Ch. 16.2 15; 16,More matlab basics:
+ ,Cartesian coordinates: distance; graphs and surfaces,Ch. 11.2; 11.3,Ch. 18.2 9; 16,integration
+ ,Surfaces and examples; contour diagrams,Ch. 11.4
+Week 4,contour diagrams and linear functions,Ch. 11.5,Ch. 11.1 9; 17; 20,Plotting surfaces and
+ ,Functions of 3 variables and level surfaces,Ch. 11.6,Ch. 11.3 5; 13,contours
+ ,Surfaces represented as functions of 3 variables
+Week 5,partial derivatives and surfaces,Ch. 13.1,Ch. 11.4 8; 23,Surfaces and 
+ ,Computing and interpreting partial derivatives,Ch. 13.2; 13.3,Ch. 11.5 14,continuity
+ ,Differentiability and tangent plane,Ch. 13.3; 13.4,Ch. 11.6 7; 13
+Week 6,Gradients and directional derivatives,Ch. 13.5,mid-semester test,no practical
+ ,Properties and uses of gradients: conservative fields,Ch. 13.6
+ ,chain rule; 2nd order partial derivatives; local extrema,Ch. 13.7; 14.1
+Week 7,local and global extrema: unconstrained optimisation,Ch. 14.2,Ch. 13.2 26; 34,Local maxima and
+ ,Lagrange multipliers and gradients for optimisation,Ch. 14.3,Ch. 13.3 4; 23,minima
+ ,Taylor series for a single variable function; radius of convergence,Ch. 9.1; 9.2,Ch. 13.6 12,Project 1 due 
+Week 8,calculating Taylor series: examples,Ch. 9.3,Ch. 14.1 6; 16,Lagrange multipliers
+ ,Taylor series of functions of more than one variable,Ch. 13.8,Ch. 14.2 9
+ ,integrating functions of several variables,Ch. 15.1,Ch. 14.3 6; 24
+Week 9,No Lecture; Monday timetable, ,Ch. 9.1 9,Numerical approx.
+ ,order of integration and iterated integrals,Ch. 15.2,Ch. 9.2 5;13; 9.3 20,of surfaces by Taylor
+ ,triple integrals,Ch. 15.3,Ch. 13.8 12,series
+Week 10,simple diff. equations: motion of projectiles,Ch. 6.3,Ch. 15.1 13(e);(p),Numerical approx. of
+ ,differential equations: definitions and slope fields,Ch. 10.1; 10.2,Ch. 15.2 9; 14,multiple integration
+ ,numerical example: Euler's method,Ch. 10.3,Ch. 15.3 2; 13
+Week 11,separable equations: first order linear and nonlinear,Ch. 10.4,Ch. 10.1 9; 6,Euler's method for
+ ,first order equations and applications,Ch. 10.5,Ch. 10.2 4; 6,ODE's
+ ,examples of first order equations and applications,Ch. 10.6; 10.7,Ch. 10.3 2
+Week 12,second-order differential equations: constant coeff.,Ch. 10.8; 10.9,Ch. 10.4 8; 31,Numerical integration
+ ,simple harmonic motion,Ch. 10.5 5; 18,of ODE's
+ ,examples: damped oscillations, ,Ch. 10.6 12
+Week 13,particular solutions to second-order equations, ,Ch. 10.7 2; 19,Resonance example
+ ,examples of forced oscillations, ,Ch. 10.8 8,Project 2 due
+ ,systems of first order differential equations,Str. Ch. 6.3,Ch. 10.9 15; 20
+Week 14,examples of systems of first-order equations, ,No Tutorial,No Practical
+ ,review and examples
+ ,review and examples
+ 
+ 
+ 
+
